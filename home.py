@@ -44,7 +44,7 @@ MENU = [
     ("📋", "송장번호 등록용", "https://cjcjsongjang.streamlit.app/"),
     ("💰", "일일 매출 계산하기", "https://countdaily.streamlit.app/"),
     ("⚙️", "스마트스토어 상품변환", "https://smartconver.streamlit.app/"),
-    ("🛒", "샵바이 상품 대량", "https://marketverdeapp-zsapaw28brplratyy4qehm.streamlit.app/"),
+    ("🛒", "샵바이 상품 대량", "https://marketverdeprod.vercel.app"),
 ]
 
 # ============================================================
